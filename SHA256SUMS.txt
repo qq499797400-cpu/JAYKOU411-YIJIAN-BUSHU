@@ -1,2 +1,2 @@
-ce7152f4955c22497848ca0222c399060e913ee1b3c9be6f7f11e452d8861b4d *嘉Jaykou-一键安装-v5.zip
-88cf2af374c9e127b02ed539cd4dad56d8cc76b198566c58f11ab1d1ddb05f69 *嘉Jaykou-可选包.zip
+ce7152f4955c22497848ca0222c399060e913ee1b3c9be6f7f11e452d8861b4d *Jaykou-Codex-OneClick-v5.zip
+88cf2af374c9e127b02ed539cd4dad56d8cc76b198566c58f11ab1d1ddb05f69 *Jaykou-Optional-Pack.zip

@@ -8,10 +8,10 @@ Windows 一键安装包 —— 装好 Codex 中文版（走 `api.rgagi.cn` 中�
 
 | 文件 | 大小 | 说明 |
 |---|---:|---|
-| `嘉Jaykou-一键安装-v5.zip` | 916 MB | **主包**：启动台 + Codex 一键部署 + Antigravity 离线包 |
-| `嘉Jaykou-可选包.zip` | 455 MB | 可选组件离线包：Orca / Magpie 等 |
+| `Jaykou-Codex-OneClick-v5.zip` | 916 MB | **主包**：启动台 + Codex 一键部署 + Antigravity 离线包 |
+| `Jaykou-Optional-Pack.zip` | 455 MB | 可选组件离线包：Orca / Magpie 等 |
 
-校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)，下完可以对一下。
+校验值见 [SHA256SUMS.txt](SHA256SUMS.txt)，下完可以对一下（也等于 GitHub Release 上显示的 digest）。
 
 ## 怎么用
 
