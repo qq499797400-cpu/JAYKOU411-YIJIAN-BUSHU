@@ -1,5 +1,7 @@
 # 嘉Jaykou · Codex 一键部署
 
+**当前版本：v1.0.0**（2026-12-27 发布）· 最新包见 [Releases](../../releases)
+
 Windows 一键安装包 —— 装好 Codex 中文版（走 `api.rgagi.cn` 中转）＋ 几个常用 agent 工具。
 
 ## 下载
